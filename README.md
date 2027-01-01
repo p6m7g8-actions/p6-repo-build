@@ -1,6 +1,6 @@
-# p6m7g8-actions/p6-build
+# p6m7g8-actions/p6-repo-build
 
-- [p6m7g8-actions/p6-build](#p6m7g8-actionsp6-build)
+- [p6m7g8-actions/p6-repo-build](#p6m7g8-actionsp6-repo-build)
   - [Usage](#usage)
 
 ## Usage
